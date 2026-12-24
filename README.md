@@ -2,7 +2,7 @@
 
 A cross-platform shopping app (iOS, Android and web from one codebase) with an AI assistant that **only recommends products the store actually stocks**. Customers describe what they need in their own words; the assistant searches the catalog, respects budget and product type, handles follow-ups like "anything cheaper?", compares products and says so honestly when nothing fits.
 
-**Live demo:** _add your Vercel link here_ (opens as a phone next to a short project description)
+**Live demo:** https://shopsense-tawny.vercel.app (opens as a phone next to a short project description)
 
 > Portfolio project. The store, brands and products are fictional, and checkout is a demo (no payment).
 
