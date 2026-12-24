@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "ShopSense",
+    "slug": "shopsense",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "ShopSense \u2013 AI shopping assistant app",
+      "shortName": "ShopSense",
+      "description": "React Native shopping app with an AI assistant that only recommends products in stock. Portfolio demo by Hamail Aslam Khan.",
+      "themeColor": "#EA580C",
+      "backgroundColor": "#F8F7F5",
+      "bundler": "metro"
+    }
+  }
+}
